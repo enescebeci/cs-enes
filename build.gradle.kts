@@ -50,15 +50,14 @@ subprojects {
             compileSdkVersion(35)
             targetSdk = 35
         }
-
-        compileOptions {
-          JavaVersion.VERSION_11
-           JavaVersion.VERSION_11
+  compileOptions {
+            sourceCompatibility = JavaVersion.VERSION_11
+            targetCompatibility = JavaVersion.VERSION_11
         }
 
         tasks.withType<KotlinJvmCompile> {
             compilerOptions {
-               JvmTarget.JVM_11
+                jvmTarget.set(JvmTarget.JVM_11)
                 freeCompilerArgs.addAll(
                     "-Xno-call-assertions",
                     "-Xno-param-assertions",
