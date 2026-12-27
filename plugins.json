@@ -1,0 +1,21 @@
+[
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=archive.org&sz=%size%",
+        "fileHash": "sha256-11117e95ac6e8ff2f47c3ce30228297bafbfc4722995bd9e018d60cf95c9c0be",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/enescebeci/cs-enes",
+        "fileSize": 29517,
+        "status": 1,
+        "authors": [
+            "Luna712"
+        ],
+        "tvTypes": [
+            "Others"
+        ],
+        "version": 1,
+        "internalName": "InternetArchiveProvider",
+        "description": "Watch content from the Internet Archive at archive.org",
+        "url": "https://raw.githubusercontent.com/enescebeci/cs-enes/builds/InternetArchiveProvider.cs3",
+        "name": "InternetArchiveProvider"
+    }
+]
